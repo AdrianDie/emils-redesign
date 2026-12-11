@@ -1,3 +1,6 @@
+// MERK: menyen er forhåndsrendret inn i HTML-en (for Google og KI-søk). Etter endring her: kjør
+//   python C:/Users/adria/website-mirrors/_verktoy/forhandsrender-meny.py <meny-side.html>
+// på både norsk og engelsk menyside, ellers viser HTML-kilden gammel meny (nettleseren viser alltid riktig).
 /* Emil's Kebab & Pizzeria — full meny, hentet fra kundens trykte menykort */
 var EMILS_MENU = {
   allergenLegend: "Hvete [1] · Melk [2] · Soya [3] · Sesam [4] · Selleri [5] · Sennep [6] · Egg [7] · Fisk [8]",
